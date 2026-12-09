@@ -9,9 +9,6 @@ hero:
     - theme: brand
       text: 快速开始
       link: /guide/getting-started
-    - theme: alt
-      text: 发布流程
-      link: /guide/deploy
 
 features:
   - title: 纯 Markdown 写作

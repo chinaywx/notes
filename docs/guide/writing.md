@@ -2,17 +2,17 @@
 
 ## 新增页面
 
-1. 在 `docs/` 下建目录和 `.md` 文件，例如 `docs/notes/2026-12-04.md`。
+1. 在 `docs/` 下建目录和 `.md` 文件，例如 `docs/guide/2026-12-04.md`。
 2. 在 `docs/.vitepress/config.mts` 的 `sidebar` 对应分组里加一行：
 
 ```ts
-{ text: '12 月 4 日', link: '/notes/2026-12-04' }
+{ text: '12 月 4 日', link: '/guide/2026-12-04' }
 ```
 
 3. 保存即生效，本地开发时侧边栏会热更新。
 
 ::: tip 链接写法
-站内链接写成以 `/` 开头的绝对路径，例如 `/notes/agent-notes`，不要写 `../notes/agent-notes.md`。配置里开了 `cleanUrls: true`，所以链接不带 `.html` 后缀。
+站内链接写成以 `/` 开头的绝对路径，例如 `/projects/knowledge-base/ingestion`，不要写 `../projects/knowledge-base/ingestion.md`。配置里开了 `cleanUrls: true`，所以链接不带 `.html` 后缀。
 :::
 
 ## 新增项目笔记

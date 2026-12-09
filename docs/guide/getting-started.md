@@ -45,7 +45,6 @@ npm run docs:preview
 │   │       └── custom.css    # 颜色、字体的覆盖
 │   ├── public                # 原样拷贝的静态资源（logo、favicon、图片）
 │   ├── guide                 # 指南栏目
-│   ├── notes                 # 笔记栏目
 │   └── index.md              # 首页
 ├── .github/workflows/deploy.yml  # GitHub Pages 自动发布
 └── package.json
@@ -55,4 +54,3 @@ npm run docs:preview
 
 1. `docs/.vitepress/config.mts` 里的 `title`、`description`、`nav`、`sidebar`、`socialLinks`。
 2. `docs/index.md` 的 `hero` 文案，改成你自己的定位。
-3. 删掉 `docs/notes/agent-notes.md`、`docs/notes/reading.md` 这两篇示例笔记，写你自己的。

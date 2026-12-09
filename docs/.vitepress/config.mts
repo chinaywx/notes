@@ -24,9 +24,7 @@ export default defineConfig({
 
     nav: [
       { text: '指南', link: '/guide/getting-started', activeMatch: '/guide/' },
-      { text: '项目', link: '/projects/', activeMatch: '/projects/' },
-      { text: '笔记', link: '/notes/', activeMatch: '/notes/' },
-      { text: '发布', link: '/guide/deploy' }
+      { text: '项目', link: '/projects/', activeMatch: '/projects/' }
     ],
 
     sidebar: {
@@ -80,17 +78,6 @@ export default defineConfig({
             { text: '检索、重排与证据组装', link: '/projects/knowledge-base/retrieval' },
             { text: 'Agent 接口：工具契约', link: '/projects/knowledge-base/agent-interface' },
             { text: '效果评估：分层与归因', link: '/projects/knowledge-base/evaluation' }
-          ]
-        }
-      ],
-      '/notes/': [
-        {
-          text: '笔记',
-          items: [
-            { text: '全部笔记', link: '/notes/' },
-            { text: '项目笔记', link: '/projects/' },
-            { text: '示例：Agent 开发笔记', link: '/notes/agent-notes' },
-            { text: '示例：读书笔记', link: '/notes/reading' }
           ]
         }
       ]
