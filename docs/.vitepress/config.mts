@@ -24,6 +24,7 @@ export default defineConfig({
 
     nav: [
       { text: '指南', link: '/guide/getting-started', activeMatch: '/guide/' },
+      { text: '项目', link: '/projects/', activeMatch: '/projects/' },
       { text: '笔记', link: '/notes/', activeMatch: '/notes/' },
       { text: '发布', link: '/guide/deploy' }
     ],
@@ -39,11 +40,55 @@ export default defineConfig({
           ]
         }
       ],
+      '/projects/': [
+        {
+          text: '项目笔记',
+          items: [
+            { text: '全部项目', link: '/projects/' },
+            { text: '文档知识库', link: '/projects/knowledge-base/' }
+          ]
+        }
+      ],
+      '/projects/knowledge-base/': [
+        {
+          text: '文档知识库',
+          items: [{ text: '项目总览', link: '/projects/knowledge-base/' }]
+        },
+        {
+          text: '一、数据模型与入口',
+          items: [
+            { text: '文档模型：要保留什么', link: '/projects/knowledge-base/document' },
+            { text: '采集与准入：先把账建对', link: '/projects/knowledge-base/ingestion' }
+          ]
+        },
+        {
+          text: '二、入库流水线',
+          items: [
+            { text: '文档解析与数字身份', link: '/projects/knowledge-base/parsing' },
+            { text: '文本清洗与锚点保真', link: '/projects/knowledge-base/cleaning' },
+            { text: '文本切分：边界与粒度', link: '/projects/knowledge-base/chunking' },
+            { text: '文档卡片：文档级索引', link: '/projects/knowledge-base/doc-card' }
+          ]
+        },
+        {
+          text: '三、索引与存储',
+          items: [{ text: '向量化：模型、度量与存储', link: '/projects/knowledge-base/embedding' }]
+        },
+        {
+          text: '四、在线服务与闭环',
+          items: [
+            { text: '检索、重排与证据组装', link: '/projects/knowledge-base/retrieval' },
+            { text: 'Agent 接口：工具契约', link: '/projects/knowledge-base/agent-interface' },
+            { text: '效果评估：分层与归因', link: '/projects/knowledge-base/evaluation' }
+          ]
+        }
+      ],
       '/notes/': [
         {
           text: '笔记',
           items: [
             { text: '全部笔记', link: '/notes/' },
+            { text: '项目笔记', link: '/projects/' },
             { text: '示例：Agent 开发笔记', link: '/notes/agent-notes' },
             { text: '示例：读书笔记', link: '/notes/reading' }
           ]

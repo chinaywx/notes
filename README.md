@@ -29,6 +29,7 @@ docs/
 │   └── theme/          # 主题入口 + 自定义 CSS
 ├── public/             # logo、favicon、图片（原样拷贝）
 ├── guide/              # 指南
+├── projects/           # 项目笔记，按项目建立独立目录
 ├── notes/              # 笔记
 └── index.md            # 首页
 .github/workflows/deploy.yml   # 自动发布

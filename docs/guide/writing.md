@@ -15,6 +15,22 @@
 站内链接写成以 `/` 开头的绝对路径，例如 `/notes/agent-notes`，不要写 `../notes/agent-notes.md`。配置里开了 `cleanUrls: true`，所以链接不带 `.html` 后缀。
 :::
 
+## 新增项目笔记
+
+长期项目笔记统一放在 `docs/projects/<project-name>/` 下，每个项目至少有一个 `index.md` 作为项目入口：
+
+```text
+docs/projects/
+├── index.md
+├── knowledge-base/
+│   ├── index.md
+│   └── ingestion.md
+└── another-project/
+    └── index.md
+```
+
+项目目录名使用英文小写加连字符，页面路由对应为 `/projects/<project-name>/`。在 `config.mts` 的顶层 `sidebar` 对象中，以 `/projects/<project-name>/` 为键配置该项目的侧边栏，避免不同项目的导航互相混入。
+
 ## 常用语法
 
 ### 提示容器
